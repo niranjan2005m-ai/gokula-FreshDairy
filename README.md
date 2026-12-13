@@ -188,3 +188,14 @@ npm run build
 4. Deploy and copy your Vercel URL into Render's `CORS_ORIGINS` (redeploy Render if needed).
 5. Open the published Vercel URL, visit `/health` to confirm live backend + DB status, and test all three demo logins.
 
+## 🌐 Live Application
+**Live app:** https://gokula-fresh-dairy.vercel.app/
+
+### Try the Application
+
+1. Open the web application.
+2. Log in using one of the demo accounts listed below.
+3. Explore the Customer, Delivery Staff and Owner dashboards.
+4. Test milk pause/resume, delivery tracking, billing and the AI assistants.
+
+**Deployment:** Vercel (Frontend) · Render (Backend) · Supabase (Database)

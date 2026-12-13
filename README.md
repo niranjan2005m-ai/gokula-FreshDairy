@@ -188,7 +188,3 @@ npm run build
 4. Deploy and copy your Vercel URL into Render's `CORS_ORIGINS` (redeploy Render if needed).
 5. Open the published Vercel URL, visit `/health` to confirm live backend + DB status, and test all three demo logins.
 
-## 11. AI Tools Used
-
-- **Google Gemini API (`google-genai` SDK, configured `GEMINI_MODEL`)** via GenerateContent with `response_mime_type="application/json"`, the `GeminiPauseExtraction` Pydantic response schema and low thinking. Preview remains read-only; database changes require explicit confirmation. To check the configured provider without database access, run `.venv/bin/python backend/check_gemini_pause.py` (a real API call with a separate 120-second diagnostic timeout).
-- **Antigravity AI coding assistant** used during development under human review and test verification.
